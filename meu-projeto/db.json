@@ -1,0 +1,19 @@
+{
+    "usuarios": [
+        {
+            "nome": "João Silva",
+            "email": "joao@gmail.com",
+            "telefone": "(71) 98765-4321"
+        },
+        {
+            "nome": "Maria Souza",
+            "email": "maria@gmail.com",
+            "telefone": "(71) 91234-5678"
+        },
+        {
+            "nome": "Carlos Oliveira",
+            "email": "carlos@gmail.com",
+            "telefone": "(71) 92345-6789"
+        }
+    ]
+}
